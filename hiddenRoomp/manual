@@ -1,0 +1,109 @@
+// ============================================
+// ENHANCED CONTROLS SUMMARY
+// ============================================
+
+/*
+LIGHTING:
+  1 - Toggle Light 1 (white, always on requirement)
+  2 - Toggle Light 2 (blue, toggleable requirement)
+
+MATERIALS:
+  M - Switch between Material A and Material B
+
+CAMERA PRESETS:
+  C - Cycle through Camera 1, 2, 3 (preset positions)
+
+CAMERA MANUAL CONTROLS:
+  Arrow Up    - Increase camera latitude (look up)
+  Arrow Down  - Decrease camera latitude (look down)
+  Arrow Left  - Decrease camera longitude (rotate left)
+  Arrow Right - Increase camera longitude (rotate right)
+  Page Up     - Move camera closer
+  Page Down   - Move camera farther
+
+MODEL CONTROLS:
+  R - Toggle model rotation ON/OFF
+
+BUMP MAPPING:
+  B - Toggle bump mapping ON/OFF
+  V - Cycle through different bump textures
+  [ - Decrease bump strength
+  ] - Increase bump strength
+  T - Toggle using FEEDBACK texture as bump map
+
+ENVIRONMENT MAPPING:
+  E - Toggle environment mapping ON/OFF
+  G - Cycle through different environment textures
+  Y - Toggle using FEEDBACK texture as environment map
+
+BACKGROUND:
+  H - Toggle background rendering ON/OFF
+  U - Toggle using FEEDBACK texture as background
+
+FEEDBACK MODE:
+  F - Toggle feedback mode ON/OFF
+  , - Rotate feedback left (slower)
+  . - Rotate feedback right (faster)
+  - - Shrink feedback scale
+  = - Grow feedback scale
+
+FEEDBACK AS TEXTURE OPTIONS:
+  T - Use feedback texture for BUMP mapping (trippy bump effects!)
+  Y - Use feedback texture for ENVIRONMENT mapping (reflective feedback)
+  U - Use feedback texture for BACKGROUND (recursive backgrounds)
+
+All assignment requirements met:
+✓ Renders OBJ model (bunny, dragon, or buddha)
+✓ Two lights (white always on, blue toggleable)
+✓ Two materials with exact specifications
+✓ Three camera positions
+✓ Textures (environment mapping + bump mapping)
+✓ All controls documented
+
+NEW FEATURES:
+✓ Feedback texture can be used for bump/env/background mapping
+✓ Camera rotation controls (latitude/longitude/distance)
+✓ Toggle model rotation on/off
+✓ Smooth orbital camera movement
+✓ Independent control of all feedback texture applications
+
+USAGE TIPS:
+- Turn on feedback mode (F) first to generate the feedback texture
+- Then use T/Y/U to apply feedback as different texture types
+- Combine with camera rotation (arrows) for interesting views
+- Stop model rotation (R) to focus on texture effects
+- Adjust feedback parameters (,./-=-) for different effects
+*/
+
+// ===== UPDATED CONTROLS =====
+/*
+TEXTURE SYSTEM:
+  G - Cycle ambient/environment texture (background + object env use SAME texture)
+      Last option = FEEDBACK (when feedback mode is ON)
+  V - Cycle bump texture
+      Last option = FEEDBACK (when feedback mode is ON)
+
+BACKGROUND MODES:
+  K - Toggle between SPHERICAL and DIRECT background mapping
+      SPHERICAL: Current camera-aware projection
+      DIRECT: Raw texture stretched to screen
+  H - Toggle background on/off
+
+OBJECT TEXTURE MODES (priority order):
+  I - Toggle UV texture mapping
+  E - Toggle environment mapping
+  Default: Material diffuse color
+
+  Priority: UV Texture > Environment > Material
+
+UV TEXTURE:
+  J - Set UV texture from current ambient texture
+  I - Toggle UV texture mapping on/off
+
+FEEDBACK:
+  F - Toggle feedback mode ON/OFF
+      When ON, feedback becomes available as last option in G and V cycles
+  - / = - Adjust feedback scale
+
+*/
+

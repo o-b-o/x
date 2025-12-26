@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/objects">
+        <file>objects/bunny.obj</file>
+        <file>objects/dragon.obj</file>
+        <file>objects/Sphere_Patches.obj</file>
+        <file>objects/Teapot.obj</file>
+    </qresource>
+    <qresource prefix="/texturs">
+        <file>texturs/bump3.jpg</file>
+        <file>texturs/demon2.jpg</file>
+        <file>texturs/genesis.jpg</file>
+        <file>texturs/light.jpg</file>
+        <file>texturs/reign.jpg</file>
+        <file>texturs/shrek.jpg</file>
+        <file>texturs/thetruth.jpg</file>
+        <file>texturs/thisisfine.jpg</file>
+        <file>texturs/unexpectedVariable.jpg</file>
+    </qresource>
+    <qresource prefix="/shaders"/>
+</RCC>
